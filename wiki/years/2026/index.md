@@ -1,6 +1,6 @@
 # 2026年 日本のゲームコミュニティ大会 — カタログ（Index）
 
-現在、**11ジャンル・計296件** の大会・コミュニティイベントを記録しています。
+現在、**11ジャンル・計304件** の大会・コミュニティイベントを記録しています。
 
 - [コミュニティ大会の定義・判定基準](../../definition.md)
 - [更新ログ（log.md）](../../log.md)
@@ -10,10 +10,10 @@
 
 | ジャンル | 収録数 | 主な対象タイトル |
 | --- | --- | --- |
-| [格闘ゲーム](genres/fighting/index.md) | 60件 | スト6, GGST, UNI2, スト2, 鉄拳8, GBVSR, KOF, 2XKO, 餓狼CotW, MGCMCE 等 |
+| [格闘ゲーム](genres/fighting/index.md) | 65件 | スト6, GGST, UNI2, スト2, 鉄拳8, GBVSR, KOF, 2XKO, 餓狼CotW, MGCMCE 等 |
 | [スマブラ](genres/smash/index.md) | 177件 | 大乱闘スマッシュブラザーズ SPECIAL |
 | [FPS](genres/fps/index.md) | 17件 | VALORANT, Overwatch 2, Apex Legends |
-| [MOBA](genres/moba/index.md) | 4件 | League of Legends |
+| [MOBA](genres/moba/index.md) | 7件 | League of Legends |
 | [スプラトゥーン](genres/splatoon/index.md) | 7件 | スプラトゥーン3 |
 | [ポケモン](genres/pokemon/index.md) | 4件 | Pokémon Champions / ポケモンSV |
 | [RTA](genres/rta/index.md) | 7件 | Real Time Attack（各種マラソン・リレー・TA大会） |

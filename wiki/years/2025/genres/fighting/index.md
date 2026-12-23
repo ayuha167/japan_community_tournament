@@ -2,12 +2,17 @@
 
 主な対象タイトル: スト6, GGST, UNI2, スト2, 鉄拳8, GBVSR, KOF, 2XKO, 餓狼CotW, MGCMCE 等
 
-収録件数: **21件**
+収録件数: **26件**
 
 | 大会名 | 対象タイトル | 開催時期（2025年） | 主催者・運営母体 | 区分 | 形式 |
 | --- | --- | --- | --- | --- | --- |
 | [BYOC Wednesday（2025）](byoc-wednesday.md) | 多タイトル（スト6・GGST・UNI2等） | 毎週水曜 | Tatakai関連コミュニティ | `コミュニティ・有志` | 定例オフライン対戦会 |
-| [Fighters Crossover 各地定例（2025）](fighters-crossover.md) | ストリートファイター6 | 定期開催 | Fighters Crossover各地主催者 | `コミュニティ・有志` | 定例オフライン対戦会 |
+| [Fighters Crossover 秋葉原](fighters-crossover-akihabara.md) | ストリートファイター6 | 2025年定期開催 | Fighters Crossover 秋葉原 主催者 | `コミュニティ・有志` | 定例オフライン対戦会 |
+| [Fighters Crossover 金沢](fighters-crossover-kanazawa.md) | ストリートファイター6 | 2025年定期開催 | Fighters Crossover 金沢 主催者 | `コミュニティ・有志` | 定例オフライン対戦会 |
+| [Fighters Crossover 高知](fighters-crossover-kochi.md) | ストリートファイター6 | 2025年定期開催 | Fighters Crossover 高知 主催者 | `コミュニティ・有志` | 定例オフライン対戦会 |
+| [Fighters Crossover 京都](fighters-crossover-kyoto.md) | ストリートファイター6 | 2025年定期開催 | Fighters Crossover 京都 主催者 | `コミュニティ・有志` | 定例オフライン対戦会 |
+| [Fighters Crossover 長野](fighters-crossover-nagano.md) | ストリートファイター6 | 2025年定期開催 | Fighters Crossover 長野 主催者 | `コミュニティ・有志` | 定例オフライン対戦会 |
+| [Fighters Crossover 徳島](fighters-crossover-tokushima.md) | ストリートファイター6 | 2025年定期開催 | Fighters Crossover 徳島 主催者 | `コミュニティ・有志` | 定例オフライン対戦会 |
 | [2XKO JAPAN KNOCKOUT Presented by PLAYBRAIN](startgg-2xko-japan-knockout-presented-by-playbrain.md) | 2XKO | 2025年11月08日 | start.gg主催者（要確認） | `コミュニティ・有志` | オンライン大会 |
 | [BIG BANG FIST #3](startgg-big-bang-fist-3.md) | TEKKEN 8 | 2025年10月26日 | start.gg主催者（要確認） | `コミュニティ・有志` | 大型オフライン大会 |
 | [DNECUP 2025 in Tokushima](startgg-dnecup-2025-in-tokushima.md) | Street Fighter 6 | 2025年09月20日 | start.gg主催者（要確認） | `コミュニティ・有志` | 大型オフライン大会 |

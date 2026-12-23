@@ -1,6 +1,6 @@
 # 2025年 日本のゲームコミュニティ大会 — カタログ（Index）
 
-現在、**11ジャンル・計107件** の大会・コミュニティイベントを記録しています。
+現在、**11ジャンル・計114件** の大会・コミュニティイベントを記録しています。
 
 - [コミュニティ大会の定義・判定基準](../../definition.md)
 - [更新ログ（log.md）](../../log.md)
@@ -10,10 +10,10 @@
 
 | ジャンル | 収録数 | 主な対象タイトル |
 | --- | --- | --- |
-| [格闘ゲーム](genres/fighting/index.md) | 21件 | スト6, GGST, UNI2, スト2, 鉄拳8, GBVSR, KOF, 2XKO, 餓狼CotW, MGCMCE 等 |
+| [格闘ゲーム](genres/fighting/index.md) | 26件 | スト6, GGST, UNI2, スト2, 鉄拳8, GBVSR, KOF, 2XKO, 餓狼CotW, MGCMCE 等 |
 | [スマブラ](genres/smash/index.md) | 81件 | 大乱闘スマッシュブラザーズ SPECIAL |
 | [FPS](genres/fps/index.md) | 0件 | VALORANT, Overwatch 2, Apex Legends |
-| [MOBA](genres/moba/index.md) | 0件 | League of Legends |
+| [MOBA](genres/moba/index.md) | 2件 | League of Legends |
 | [スプラトゥーン](genres/splatoon/index.md) | 1件 | スプラトゥーン3 |
 | [ポケモン](genres/pokemon/index.md) | 0件 | Pokémon Champions / ポケモンSV |
 | [RTA](genres/rta/index.md) | 2件 | Real Time Attack（各種マラソン・リレー・TA大会） |
