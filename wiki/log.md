@@ -32,3 +32,11 @@
 - **start.gg（スマブラSP）**: スマバトSP（第68回）、マエスマ'TOP #2 / GRAND WARS、グランドスラム（愛知）、growup（愛知）、極冠（北海道）、雷影杯（神奈川）の6件を追加。篝火 #16（11/21-22）とウメブラSP13（9/20-21）の日程を補完。
 - **Tonamel / start.gg（格闘ゲーム）**: OURSSHIP CUP、酒場杯、スライムCUP（スト6）、火の鉄拳交流杯、THROW the SPARK、SHO拳カップ、MASTERCUP TRY TOKYO 2026（鉄拳8）、RISING FIELD、大将杯、ナルガ杯（GBVSR）の10件を追加。
 - **2026年合計**: 106件。
+
+## 2026-12-24 — start.gg 公式 GraphQL API からの一括取り込み（2025 / 2026 / 2027）
+
+- `scripts/fetch_startgg.py` により `countryCode: "JP"` の大会データを取得し、`raw/sources/startgg-jp-{2025,2026,2027}.json` に保存。
+- `scripts/ingest_startgg.py` によりジャンル自動判定・1大会1ファイルで取り込み、全インデックスを再生成。
+  - 2025年: +97件（合計 107件）
+  - 2026年: +190件（合計 296件）
+  - 2027年: +34件（合計 35件）

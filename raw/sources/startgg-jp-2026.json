@@ -1,0 +1,4358 @@
+[
+  {
+    "id": 985975,
+    "name": "渋谷\"達\" FINAL shibuya -tatsu-",
+    "slug": "tournament/final-shibuya-tatsu",
+    "startAt": 1798538400,
+    "endAt": 1798551000,
+    "numAttendees": 32,
+    "city": "渋谷区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 962447,
+    "name": "SplashGo #14.5 in OSAKA",
+    "slug": "tournament/splashgo-14-5-in-osaka",
+    "startAt": 1798335000,
+    "endAt": 1798362000,
+    "numAttendees": 187,
+    "city": "大阪市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SplashGo #14.5 in OSAKA",
+        "numEntrants": 45,
+        "videogame": {
+          "id": 36202,
+          "name": "Splatoon 3"
+        }
+      }
+    ]
+  },
+  {
+    "id": 982922,
+    "name": "たまスマぶりブラ ～スマ晦日～",
+    "slug": "tournament/-3366",
+    "startAt": 1798333200,
+    "endAt": 1798351200,
+    "numAttendees": 37,
+    "city": "札幌市",
+    "addrState": "北海道",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "tamasuma",
+        "numEntrants": 36,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 978662,
+    "name": "IMPACT MAJOR#9",
+    "slug": "tournament/impact-major-9",
+    "startAt": 1798329600,
+    "endAt": 1798369200,
+    "numAttendees": 255,
+    "city": "町田市",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 252,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 982603,
+    "name": "西条スマッシュU",
+    "slug": "tournament/u-7",
+    "startAt": 1798329600,
+    "endAt": 1798371000,
+    "numAttendees": 54,
+    "city": "東広島市",
+    "addrState": "広島県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス/Singles",
+        "numEntrants": 52,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 979077,
+    "name": "第75回スマバトSP",
+    "slug": "tournament/75-sp-1",
+    "startAt": 1798248600,
+    "endAt": 1798281000,
+    "numAttendees": 348,
+    "city": "大東市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "予選あり1on1トーナメント",
+        "numEntrants": 319,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 978658,
+    "name": "IMPACT MAJOR#8",
+    "slug": "tournament/impact-major-8",
+    "startAt": 1798243200,
+    "endAt": 1798282800,
+    "numAttendees": 236,
+    "city": "町田市",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 231,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 985089,
+    "name": "Weekly Smash Party ～スマパ～ #257",
+    "slug": "tournament/weekly-smash-party-257",
+    "startAt": 1798016400,
+    "endAt": 1798032600,
+    "numAttendees": 66,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SPECIAL 1on1/ Ultimate Singles",
+        "numEntrants": 64,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 984339,
+    "name": "渋谷\"達\" #155 shibuya -tatsu-",
+    "slug": "tournament/155-shibuya-tatsu",
+    "startAt": 1797933600,
+    "endAt": 1797946200,
+    "numAttendees": 32,
+    "city": "渋谷区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 960506,
+    "name": "真・スマのみや#21",
+    "slug": "tournament/21-20",
+    "startAt": 1797732000,
+    "endAt": 1797762600,
+    "numAttendees": 50,
+    "city": "佐野市",
+    "addrState": "栃木県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "大会",
+        "numEntrants": 50,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 965383,
+    "name": "BIG LAGOON Ⅴ",
+    "slug": "tournament/big-lagoon-10",
+    "startAt": 1797728400,
+    "endAt": 1797764400,
+    "numAttendees": 112,
+    "city": "新潟市",
+    "addrState": "新潟県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "BIG LAGOON Ⅴ",
+        "numEntrants": 112,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 976293,
+    "name": "growup_7",
+    "slug": "tournament/growup_7",
+    "startAt": 1797645600,
+    "endAt": 1797678000,
+    "numAttendees": 96,
+    "city": "名古屋市",
+    "addrState": "愛知県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "1on1 tournament",
+        "numEntrants": 96,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 979618,
+    "name": "【第14回】Moon!",
+    "slug": "tournament/14-moon",
+    "startAt": 1797645600,
+    "endAt": 1797674400,
+    "numAttendees": 37,
+    "city": "広島市",
+    "addrState": "広島県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス/1on1 tournament",
+        "numEntrants": 34,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 974084,
+    "name": "CIRCUIT#1",
+    "slug": "tournament/circuit-1",
+    "startAt": 1797642000,
+    "endAt": 1797685200,
+    "numAttendees": 59,
+    "city": "横浜市",
+    "addrState": "神奈川県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "sp1on1",
+        "numEntrants": 59,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 975932,
+    "name": "千スマ / Sen Smash SP #11",
+    "slug": "tournament/sen-smash-sp-11",
+    "startAt": 1797638400,
+    "endAt": 1797681600,
+    "numAttendees": 130,
+    "city": "柏市",
+    "addrState": "千葉県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス / Singles",
+        "numEntrants": 111,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      },
+      {
+        "name": "アマチュア / Amateur",
+        "numEntrants": 16,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 969796,
+    "name": "Hi-tech SF6 #01",
+    "slug": "tournament/hi-tech-sf6-01",
+    "startAt": 1797606000,
+    "endAt": 1797764400,
+    "numAttendees": 234,
+    "city": "品川区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "12/19 Sat. Hi-tech SF6 3v3 Team Battle (Waseda-style)",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 43868,
+          "name": "Street Fighter 6"
+        }
+      },
+      {
+        "name": "12/20 Sun. Hi-tech SF6 1v1",
+        "numEntrants": 141,
+        "videogame": {
+          "id": 43868,
+          "name": "Street Fighter 6"
+        }
+      }
+    ]
+  },
+  {
+    "id": 982830,
+    "name": "Paradise Cup #137",
+    "slug": "tournament/paradise-cup-137",
+    "startAt": 1797505200,
+    "endAt": 1797514200,
+    "numAttendees": 128,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SF6 1vs1",
+        "numEntrants": 128,
+        "videogame": {
+          "id": 43868,
+          "name": "Street Fighter 6"
+        }
+      }
+    ]
+  },
+  {
+    "id": 980083,
+    "name": "マエスマ'HIT#217_大阪 / Maesuma'HIT#217_Osaka",
+    "slug": "tournament/hit-217_-maesuma-hit-217_osaka",
+    "startAt": 1797501600,
+    "endAt": 1797516000,
+    "numAttendees": 38,
+    "city": "大阪市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 37,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 982974,
+    "name": "Weekly Smash Party ～スマパ～ #256",
+    "slug": "tournament/weekly-smash-party-256",
+    "startAt": 1797411600,
+    "endAt": 1797427800,
+    "numAttendees": 55,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SSAJ 1on1",
+        "numEntrants": 0,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      },
+      {
+        "name": "SPECIAL 1on1/ Ultimate Singles",
+        "numEntrants": 55,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 982312,
+    "name": "渋谷\"達\" #154 shibuya -tatsu-",
+    "slug": "tournament/154-shibuya-tatsu",
+    "startAt": 1797328800,
+    "endAt": 1797341400,
+    "numAttendees": 32,
+    "city": "渋谷区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 978822,
+    "name": "TERAHORNS対戦会#12",
+    "slug": "tournament/terahorns-12-1",
+    "startAt": 1797130500,
+    "endAt": 1797159600,
+    "numAttendees": 35,
+    "city": "千代田区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "TERAHORNS対戦会#12",
+        "numEntrants": 35,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 978156,
+    "name": "【第64回】晴れスマ",
+    "slug": "tournament/64-7",
+    "startAt": 1797127200,
+    "endAt": 1797156000,
+    "numAttendees": 32,
+    "city": "岡山市",
+    "addrState": "岡山県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "第64回 晴れスマ",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 980389,
+    "name": "みどブラRevival#17_さよならロッキー＆Yone杯",
+    "slug": "tournament/revival-17_-yone",
+    "startAt": 1797127200,
+    "endAt": 1797156000,
+    "numAttendees": 103,
+    "city": "福岡市",
+    "addrState": "福岡県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "1on1トーナメント",
+        "numEntrants": 97,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 978354,
+    "name": "りぷぶらSP17 サブイベント 【2on2】",
+    "slug": "tournament/sp17-2on2",
+    "startAt": 1797055200,
+    "endAt": 1797073200,
+    "numAttendees": 33,
+    "city": "浜松市",
+    "addrState": "静岡県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "2on2",
+        "numEntrants": 16,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 978612,
+    "name": "深スマ対戦会#17",
+    "slug": "tournament/17-23",
+    "startAt": 1797048000,
+    "endAt": 1797067800,
+    "numAttendees": 56,
+    "city": "京都市",
+    "addrState": "京都府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Ultmate Singles",
+        "numEntrants": 56,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 975570,
+    "name": "彩-aya- #11",
+    "slug": "tournament/aya-11",
+    "startAt": 1797044400,
+    "endAt": 1797067800,
+    "numAttendees": 48,
+    "city": "さいたま市",
+    "addrState": "埼玉県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Ultimate Singles",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 956481,
+    "name": "りぷぶらSP17",
+    "slug": "tournament/sp17-2",
+    "startAt": 1797040800,
+    "endAt": 1797076800,
+    "numAttendees": 99,
+    "city": "浜松市",
+    "addrState": "静岡県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "1on1",
+        "numEntrants": 95,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 978007,
+    "name": "11(金)上野スマコミ#615(オープン)",
+    "slug": "tournament/11-615",
+    "startAt": 1796976000,
+    "endAt": 1796997600,
+    "numAttendees": 39,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 38,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 981581,
+    "name": "Paradise Cup #136",
+    "slug": "tournament/paradise-cup-136",
+    "startAt": 1796900400,
+    "endAt": 1796909400,
+    "numAttendees": 67,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SF6 1vs1",
+        "numEntrants": 67,
+        "videogame": {
+          "id": 43868,
+          "name": "Street Fighter 6"
+        }
+      }
+    ]
+  },
+  {
+    "id": 977057,
+    "name": "Weekly Smash Party ～スマパ～ #255",
+    "slug": "tournament/weekly-smash-party-255",
+    "startAt": 1796806800,
+    "endAt": 1796823000,
+    "numAttendees": 71,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SPECIAL 1on1/ Ultimate Singles",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      },
+      {
+        "name": "カジュアルトーナメント / Casual Tournament",
+        "numEntrants": 23,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 978009,
+    "name": "6(日)上野スマコミ#611(オープン)",
+    "slug": "tournament/6-611",
+    "startAt": 1796526000,
+    "endAt": 1796551200,
+    "numAttendees": 49,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 963479,
+    "name": "Comic Con Okinawa 2026",
+    "slug": "tournament/comic-con-okinawa-2026",
+    "startAt": 1796522400,
+    "endAt": 1796547600,
+    "numAttendees": 67,
+    "city": "北谷町",
+    "addrState": "沖縄県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Smash Tournament",
+        "numEntrants": 67,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 969874,
+    "name": "極冠#17/Kyokkan#17",
+    "slug": "tournament/17-kyokkan-17",
+    "startAt": 1796522400,
+    "endAt": 1796551200,
+    "numAttendees": 115,
+    "city": "札幌市",
+    "addrState": "北海道",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "極冠/Kyokkan",
+        "numEntrants": 113,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 969878,
+    "name": "極冠ダブルス#10/Kyokkan Doubles#10",
+    "slug": "tournament/10-kyokkan-doubles-10",
+    "startAt": 1796436000,
+    "endAt": 1796464800,
+    "numAttendees": 48,
+    "city": "札幌市",
+    "addrState": "北海道",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "KYOKKAN Doubles",
+        "numEntrants": 24,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 975219,
+    "name": "風雲 #4 (1700未満制限大会)",
+    "slug": "tournament/4-1700",
+    "startAt": 1796432400,
+    "endAt": 1796457600,
+    "numAttendees": 38,
+    "city": "大阪市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "スマブラSP 1on1 トーナメント",
+        "numEntrants": 34,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 961147,
+    "name": "第3回 錦祭 -Kinsai3-",
+    "slug": "tournament/3-kinsai3",
+    "startAt": 1796428800,
+    "endAt": 1796472000,
+    "numAttendees": 123,
+    "city": "広島市",
+    "addrState": "広島県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス/Singles",
+        "numEntrants": 121,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 978053,
+    "name": "渋谷\"達\" #152 shibuya -tatsu-",
+    "slug": "tournament/152-shibuya-tatsu",
+    "startAt": 1796119200,
+    "endAt": 1796131800,
+    "numAttendees": 32,
+    "city": "渋谷区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 971848,
+    "name": "29(日)上野スマコミ#605(オープン)",
+    "slug": "tournament/29-605",
+    "startAt": 1795921200,
+    "endAt": 1795946400,
+    "numAttendees": 44,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 44,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 971539,
+    "name": "第22回G-Smashオフライン大会",
+    "slug": "tournament/22-g-smash",
+    "startAt": 1795915800,
+    "endAt": 1795939200,
+    "numAttendees": 38,
+    "city": "高崎市",
+    "addrState": "群馬県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "スマブラSP 1on1",
+        "numEntrants": 38,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 973007,
+    "name": "Smash Open #20",
+    "slug": "tournament/smash-open-20-1",
+    "startAt": 1795910400,
+    "endAt": 1795946400,
+    "numAttendees": 32,
+    "city": "山形市",
+    "addrState": "山形県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "singles",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 954620,
+    "name": "九龍-KOWLOON-#19",
+    "slug": "tournament/kowloon-19",
+    "startAt": 1795829400,
+    "endAt": 1795861800,
+    "numAttendees": 284,
+    "city": "福岡市",
+    "addrState": "福岡県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "KOWLOON_SP",
+        "numEntrants": 256,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 976050,
+    "name": "RED BULL WIN STREAK",
+    "slug": "tournament/red-bull-win-streak",
+    "startAt": 1795825800,
+    "endAt": 1795863600,
+    "numAttendees": 78,
+    "city": "Nakano City",
+    "addrState": "Tokyo",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "RED BULL WIN STREAK",
+        "numEntrants": 78,
+        "videogame": {
+          "id": 49783,
+          "name": "TEKKEN 8"
+        }
+      }
+    ]
+  },
+  {
+    "id": 974731,
+    "name": "Smash薬院#165",
+    "slug": "tournament/smash-165-1",
+    "startAt": 1795775400,
+    "endAt": 1795788000,
+    "numAttendees": 49,
+    "city": "福岡市",
+    "addrState": "福岡県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "1on1トーナメント",
+        "numEntrants": 46,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 978252,
+    "name": "Paradise Cup #135",
+    "slug": "tournament/paradise-cup-135",
+    "startAt": 1795690800,
+    "endAt": 1795699800,
+    "numAttendees": 55,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SF6 1vs1",
+        "numEntrants": 55,
+        "videogame": {
+          "id": 43868,
+          "name": "Street Fighter 6"
+        }
+      }
+    ]
+  },
+  {
+    "id": 964612,
+    "name": "マエスマ'HIT#211_大阪 / Maesuma'HIT#211_Osaka",
+    "slug": "tournament/hit-211_-maesuma-hit-211_osaka",
+    "startAt": 1795687200,
+    "endAt": 1795701600,
+    "numAttendees": 40,
+    "city": "大阪市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 39,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 976421,
+    "name": "Weekly Smash Party ～スマパ～ #254",
+    "slug": "tournament/weekly-smash-party-254",
+    "startAt": 1795597200,
+    "endAt": 1795613400,
+    "numAttendees": 64,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SPECIAL 1on1/ Ultimate Singles",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      },
+      {
+        "name": "SSQM 1on1",
+        "numEntrants": 11,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 954215,
+    "name": "篝火#16/KAGARIBI#16",
+    "slug": "tournament/16-kagaribi-16",
+    "startAt": 1795219200,
+    "endAt": 1795348800,
+    "numAttendees": 2243,
+    "city": "所沢市",
+    "addrState": "埼玉県",
+    "venueName": "Pio, Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス / Singles",
+        "numEntrants": 1536,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 962504,
+    "name": "2XKO JAPAN SERIES Winter Finals",
+    "slug": "tournament/2xko-japan-series-winter-finals",
+    "startAt": 1795186800,
+    "endAt": 1795348800,
+    "numAttendees": 55,
+    "city": "Minato City",
+    "addrState": "Tokyo",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "2XKO JAPAN SERIES Winter Finals",
+        "numEntrants": 49,
+        "videogame": {
+          "id": 64423,
+          "name": "2XKO"
+        }
+      }
+    ]
+  },
+  {
+    "id": 971844,
+    "name": "20(金)上野スマコミ#600(オープン)",
+    "slug": "tournament/20-600",
+    "startAt": 1795161600,
+    "endAt": 1795183200,
+    "numAttendees": 64,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 64,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 967104,
+    "name": "Pre-篝火#16/Pre-KAGARIBI#16",
+    "slug": "tournament/pre-16-pre-kagaribi-16",
+    "startAt": 1795132800,
+    "endAt": 1795176000,
+    "numAttendees": 128,
+    "city": "所沢市",
+    "addrState": "埼玉県",
+    "venueName": "Pio, Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス / Singles",
+        "numEntrants": 128,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 964611,
+    "name": "マエスマ'HIT#210_大阪 / Maesuma'HIT#210_Osaka",
+    "slug": "tournament/hit-210_-maesuma-hit-210_osaka",
+    "startAt": 1795082400,
+    "endAt": 1795096800,
+    "numAttendees": 38,
+    "city": "大阪市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 36,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 974445,
+    "name": "Shibuya G.G.Smash Weekly 89",
+    "slug": "tournament/shibuya-g-g-smash-weekly-89",
+    "startAt": 1795078800,
+    "endAt": 1795095000,
+    "numAttendees": 36,
+    "city": "渋谷区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles",
+        "numEntrants": 33,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 971843,
+    "name": "19(木)上野スマコミ#599(オープン)",
+    "slug": "tournament/19-599",
+    "startAt": 1795075200,
+    "endAt": 1795096800,
+    "numAttendees": 49,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 47,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 974419,
+    "name": "Weekly Smash Party ～スマパ～ #253",
+    "slug": "tournament/weekly-smash-party-253",
+    "startAt": 1794992400,
+    "endAt": 1795008600,
+    "numAttendees": 100,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SPECIAL 1on1/ Ultimate Singles",
+        "numEntrants": 72,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 971842,
+    "name": "18(水)上野スマコミ#598(オープン)",
+    "slug": "tournament/18-598",
+    "startAt": 1794988800,
+    "endAt": 1795010400,
+    "numAttendees": 32,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 964609,
+    "name": "マエスマ'HIT#209_京都 / Maesuma'HIT#209_Kyoto",
+    "slug": "tournament/hit-209_-maesuma-hit-209_kyoto",
+    "startAt": 1794823200,
+    "endAt": 1794837600,
+    "numAttendees": 37,
+    "city": "京都市",
+    "addrState": "京都府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 35,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 960791,
+    "name": "第６回あのあのブラザーズ",
+    "slug": "tournament/-3255",
+    "startAt": 1794708000,
+    "endAt": 1794740400,
+    "numAttendees": 188,
+    "city": "名古屋市",
+    "addrState": "愛知県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "1on1 tournament",
+        "numEntrants": 188,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 966828,
+    "name": "九龍withうめき 一般の部",
+    "slug": "tournament/with-6",
+    "startAt": 1794706200,
+    "endAt": 1794729600,
+    "numAttendees": 67,
+    "city": "添田町",
+    "addrState": "福岡県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "11/15 KOWLOONxUMEKI",
+        "numEntrants": 64,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 963740,
+    "name": "Badawi#7",
+    "slug": "tournament/badawi-7",
+    "startAt": 1794621600,
+    "endAt": 1794654000,
+    "numAttendees": 52,
+    "city": "亀岡市",
+    "addrState": "京都府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Badawi",
+        "numEntrants": 52,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 967737,
+    "name": "千スマ / Sen Smash SP #10",
+    "slug": "tournament/sen-smash-sp-10",
+    "startAt": 1794614400,
+    "endAt": 1794657600,
+    "numAttendees": 43,
+    "city": "柏市",
+    "addrState": "千葉県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス / Singles",
+        "numEntrants": 42,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 969786,
+    "name": "IMPACT MAJOR#7",
+    "slug": "tournament/impact-major-7",
+    "startAt": 1794614400,
+    "endAt": 1794654000,
+    "numAttendees": 170,
+    "city": "町田市",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 169,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 967428,
+    "name": "13(金)上野スマコミ#595(オープン)",
+    "slug": "tournament/13-595",
+    "startAt": 1794556800,
+    "endAt": 1794578400,
+    "numAttendees": 34,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 33,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 973430,
+    "name": "Paradise Cup #134",
+    "slug": "tournament/paradise-cup-134-1",
+    "startAt": 1794481200,
+    "endAt": 1794490200,
+    "numAttendees": 80,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SF6 1vs1",
+        "numEntrants": 80,
+        "videogame": {
+          "id": 43868,
+          "name": "Street Fighter 6"
+        }
+      }
+    ]
+  },
+  {
+    "id": 964603,
+    "name": "マエスマ'HIT#208_大阪 / Maesuma'HIT#208_Osaka",
+    "slug": "tournament/hit-208_-maesuma-hit-208_osaka",
+    "startAt": 1794477600,
+    "endAt": 1794492000,
+    "numAttendees": 43,
+    "city": "大阪市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 41,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 972467,
+    "name": "Weekly Smash Party ～スマパ～ #252",
+    "slug": "tournament/weekly-smash-party-252",
+    "startAt": 1794387600,
+    "endAt": 1794403800,
+    "numAttendees": 74,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SPECIAL 1on1/ Ultimate Singles",
+        "numEntrants": 64,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 950801,
+    "name": "Tomica Double Survival Championship 2",
+    "slug": "tournament/tomica-double-survival-championship-2",
+    "startAt": 1794182400,
+    "endAt": 1795273140,
+    "numAttendees": 99,
+    "city": null,
+    "addrState": "神奈川県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "【Vertical】シングルス トーナメント / Singles",
+        "numEntrants": 66,
+        "videogame": {
+          "id": 48707,
+          "name": "Other"
+        }
+      },
+      {
+        "name": "【Downward】シングルストーナメント / Singles",
+        "numEntrants": 66,
+        "videogame": {
+          "id": 35678,
+          "name": "Other"
+        }
+      },
+      {
+        "name": "【Hybrid】シングルストーナメント / Singles",
+        "numEntrants": 60,
+        "videogame": {
+          "id": 35678,
+          "name": "Other"
+        }
+      },
+      {
+        "name": "【Vertical】ダブルス トーナメント / Doubles",
+        "numEntrants": 33,
+        "videogame": {
+          "id": 35678,
+          "name": "Other"
+        }
+      }
+    ]
+  },
+  {
+    "id": 961619,
+    "name": "郡スマJACK!!",
+    "slug": "tournament/jack-3",
+    "startAt": 1794103200,
+    "endAt": 1794133800,
+    "numAttendees": 54,
+    "city": "郡山市",
+    "addrState": "福島県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "大会",
+        "numEntrants": 54,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 956800,
+    "name": "マエスマ'GRAND WARS#4_岡山 / Maesuma'GRAND WARS#4_okayama",
+    "slug": "tournament/grand-wars-4_-maesuma-grand-wars-4_okayama",
+    "startAt": 1794101400,
+    "endAt": 1794135600,
+    "numAttendees": 148,
+    "city": "岡山市",
+    "addrState": "岡山県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 144,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 968024,
+    "name": "W-Zone Smash 2026",
+    "slug": "tournament/w-zone-smash-2026",
+    "startAt": 1794099600,
+    "endAt": 1794124800,
+    "numAttendees": 112,
+    "city": "新宿区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "1on1 Tournament",
+        "numEntrants": 107,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 969049,
+    "name": "デゴバト！",
+    "slug": "tournament/-3295",
+    "startAt": 1794099600,
+    "endAt": 1794135600,
+    "numAttendees": 39,
+    "city": "名古屋市",
+    "addrState": "愛知県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "1on1Tournament",
+        "numEntrants": 39,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 955273,
+    "name": "彩-aya- #10",
+    "slug": "tournament/aya-10",
+    "startAt": 1794020400,
+    "endAt": 1794042000,
+    "numAttendees": 41,
+    "city": "さいたま市",
+    "addrState": "埼玉県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Ultimate Singles",
+        "numEntrants": 41,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 965279,
+    "name": "Dual Pledge 3",
+    "slug": "tournament/dual-pledge-3",
+    "startAt": 1794016800,
+    "endAt": 1794042000,
+    "numAttendees": 39,
+    "city": "大東市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "ダブルス/Doubles",
+        "numEntrants": 18,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 959318,
+    "name": "第54回クロブラ/神奈川スマブラ対戦会クロブラ/Kurobra54",
+    "slug": "tournament/54-kurobra54",
+    "startAt": 1794013200,
+    "endAt": 1794045600,
+    "numAttendees": 199,
+    "city": "横浜市",
+    "addrState": "神奈川県",
+    "venueName": "おださがプラザ",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Kurobra/SP 1on1トーナメント",
+        "numEntrants": 179,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      },
+      {
+        "name": "Kurobra/Melee Singles",
+        "numEntrants": 14,
+        "videogame": {
+          "id": 1,
+          "name": "Super Smash Bros. Melee"
+        }
+      }
+    ]
+  },
+  {
+    "id": 965632,
+    "name": "EPOCHI Masters#1",
+    "slug": "tournament/epochi-masters-1",
+    "startAt": 1794002400,
+    "endAt": 1794060000,
+    "numAttendees": 53,
+    "city": "札幌市",
+    "addrState": "北海道",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Ultimate Singles",
+        "numEntrants": 50,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 969108,
+    "name": "Paradise Cup #133",
+    "slug": "tournament/paradise-cup-133",
+    "startAt": 1793876400,
+    "endAt": 1793885400,
+    "numAttendees": 86,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SF6 1vs1",
+        "numEntrants": 86,
+        "videogame": {
+          "id": 43868,
+          "name": "Street Fighter 6"
+        }
+      }
+    ]
+  },
+  {
+    "id": 964600,
+    "name": "マエスマ'HIT#207_大阪 / Maesuma'HIT#207_Osaka",
+    "slug": "tournament/hit-207_-maesuma-hit-207_osaka",
+    "startAt": 1793872800,
+    "endAt": 1793887200,
+    "numAttendees": 40,
+    "city": "大阪市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 38,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 970149,
+    "name": "Weekly Smash Party ～スマパ～ #250",
+    "slug": "tournament/weekly-smash-party-250",
+    "startAt": 1793782800,
+    "endAt": 1793799000,
+    "numAttendees": 73,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SPECIAL 1on1/ Ultimate Singles",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      },
+      {
+        "name": "カジュアルトーナメント / Casual Tournament",
+        "numEntrants": 21,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 968309,
+    "name": "渋谷BeeSmash BIG 7",
+    "slug": "tournament/beesmash-big-7",
+    "startAt": 1793671200,
+    "endAt": 1793689200,
+    "numAttendees": 73,
+    "city": "渋谷区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles",
+        "numEntrants": 73,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 959800,
+    "name": "第5回KU-フェス！",
+    "slug": "tournament/5-ku",
+    "startAt": 1793669400,
+    "endAt": 1793689200,
+    "numAttendees": 48,
+    "city": "吹田市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "スマブラSP 1on1",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 958547,
+    "name": "湘南杯#3",
+    "slug": "tournament/3-167",
+    "startAt": 1793505600,
+    "endAt": 1793520000,
+    "numAttendees": 56,
+    "city": "平塚市",
+    "addrState": "神奈川県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "sp1on1",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 964217,
+    "name": "【第13回】Moon! -Halloween Edition-",
+    "slug": "tournament/13-moon-halloween-edition",
+    "startAt": 1793498400,
+    "endAt": 1793530800,
+    "numAttendees": 41,
+    "city": "広島市",
+    "addrState": "広島県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス/1on1 tournament",
+        "numEntrants": 38,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 953867,
+    "name": "Victoire #2〈制限大会〉",
+    "slug": "tournament/victoire-2",
+    "startAt": 1793491200,
+    "endAt": 1793530800,
+    "numAttendees": 58,
+    "city": "北名古屋市",
+    "addrState": "愛知県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "singles tournament",
+        "numEntrants": 58,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 957627,
+    "name": "～龍王杯～",
+    "slug": "tournament/-3247",
+    "startAt": 1793415600,
+    "endAt": 1793437200,
+    "numAttendees": 80,
+    "city": "京都市",
+    "addrState": "京都府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "龍王杯",
+        "numEntrants": 80,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 938617,
+    "name": "ICE RING【スマブラオフ大会】#1",
+    "slug": "tournament/ice-ring-1",
+    "startAt": 1793412000,
+    "endAt": 1793448000,
+    "numAttendees": 48,
+    "city": "越谷市",
+    "addrState": "埼玉県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "ICE RING Tournament",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 944571,
+    "name": "極冠#16/Kyokkan#16",
+    "slug": "tournament/16-kyokkan-16",
+    "startAt": 1793412000,
+    "endAt": 1793440800,
+    "numAttendees": 72,
+    "city": "札幌市",
+    "addrState": "北海道",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "極冠/Kyokkan",
+        "numEntrants": 66,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 950545,
+    "name": "BattleGateWay #53",
+    "slug": "tournament/battlegateway-53",
+    "startAt": 1793412000,
+    "endAt": 1793444400,
+    "numAttendees": 76,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "大田区産業プラザPiO",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "スマブラDX Bクラス/Melee Amature Bracket",
+        "numEntrants": 0,
+        "videogame": {
+          "id": 1,
+          "name": "Super Smash Bros. Melee"
+        }
+      },
+      {
+        "name": "スマブラDX シングルス/Melee Singles",
+        "numEntrants": 60,
+        "videogame": {
+          "id": 1,
+          "name": "Super Smash Bros. Melee"
+        }
+      },
+      {
+        "name": "Rivals of Aether II",
+        "numEntrants": 16,
+        "videogame": {
+          "id": 53945,
+          "name": "Rivals of Aether II"
+        }
+      },
+      {
+        "name": "スマブラDX ダブルス/Melee Doubles",
+        "numEntrants": 19,
+        "videogame": {
+          "id": 1,
+          "name": "Super Smash Bros. Melee"
+        }
+      }
+    ]
+  },
+  {
+    "id": 941299,
+    "name": "STORMY NIGHT 4th FES - Day1",
+    "slug": "tournament/stormy-night-4th-fes-day1",
+    "startAt": 1793408400,
+    "endAt": 1793440800,
+    "numAttendees": 69,
+    "city": "中央区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Stormy Night 4th FES",
+        "numEntrants": 69,
+        "videogame": {
+          "id": 50203,
+          "name": "Under Night In-Birth II Sys:Celes"
+        }
+      }
+    ]
+  },
+  {
+    "id": 953008,
+    "name": "しずトナ#14",
+    "slug": "tournament/14-32",
+    "startAt": 1793404800,
+    "endAt": 1793444400,
+    "numAttendees": 92,
+    "city": "静岡市",
+    "addrState": "静岡県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Shizutona#14",
+        "numEntrants": 87,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 956768,
+    "name": "SMASH NEXT #1",
+    "slug": "tournament/smash-next-1",
+    "startAt": 1793401200,
+    "endAt": 1793444400,
+    "numAttendees": 91,
+    "city": "豊島区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SSBU singles",
+        "numEntrants": 85,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 964592,
+    "name": "マエスマ'HIT#204_京都 / Maesuma'HIT#204_Kyoto",
+    "slug": "tournament/hit-204_-maesuma-hit-204_kyoto",
+    "startAt": 1793008800,
+    "endAt": 1793023200,
+    "numAttendees": 33,
+    "city": "京都市",
+    "addrState": "京都府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 33,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 958600,
+    "name": "FlyHigh!!#30 96人トーナメント 埼玉県熊谷市スマブラ大会",
+    "slug": "tournament/flyhigh-30-96",
+    "startAt": 1792886400,
+    "endAt": 1792933200,
+    "numAttendees": 32,
+    "city": "熊谷市",
+    "addrState": "埼玉県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Fly High!! 96人トーナメント 埼玉県熊谷市スマブラ大会",
+        "numEntrants": 31,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 936556,
+    "name": "RASHINBAN 2026",
+    "slug": "tournament/rashinban-2026",
+    "startAt": 1792814400,
+    "endAt": 1792933200,
+    "numAttendees": 36,
+    "city": "板橋区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "RASHINBAN 2026",
+        "numEntrants": 36,
+        "videogame": {
+          "id": 45262,
+          "name": "Geoguessr"
+        }
+      }
+    ]
+  },
+  {
+    "id": 945682,
+    "name": "Aim For The Ace ~CHAMPIONSHIP2026~",
+    "slug": "tournament/aim-for-the-ace-championship2026",
+    "startAt": 1792810800,
+    "endAt": 1792836000,
+    "numAttendees": 42,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "フィーバールール・ダブルス",
+        "numEntrants": 12,
+        "videogame": {
+          "id": 114741,
+          "name": "Mario Tennis Fever"
+        }
+      },
+      {
+        "name": "クラシックルール・シングルス",
+        "numEntrants": 31,
+        "videogame": {
+          "id": 114741,
+          "name": "Mario Tennis Fever"
+        }
+      },
+      {
+        "name": "フィーバールール・シングルス",
+        "numEntrants": 19,
+        "videogame": {
+          "id": 114741,
+          "name": "Mario Tennis Fever"
+        }
+      },
+      {
+        "name": "クラシックルール・ダブルス",
+        "numEntrants": 15,
+        "videogame": {
+          "id": 114741,
+          "name": "Mario Tennis Fever"
+        }
+      }
+    ]
+  },
+  {
+    "id": 954483,
+    "name": "とんスマ#20",
+    "slug": "tournament/20-17",
+    "startAt": 1792805400,
+    "endAt": 1792841400,
+    "numAttendees": 93,
+    "city": "仙台市",
+    "addrState": "宮城県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Super Smash Bros. Singles Tournament",
+        "numEntrants": 93,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 958533,
+    "name": "第74回スマバトSP",
+    "slug": "tournament/74-sp-2",
+    "startAt": 1792805400,
+    "endAt": 1792837800,
+    "numAttendees": 317,
+    "city": "大東市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "予選あり1on1トーナメント",
+        "numEntrants": 289,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 955923,
+    "name": "知恵捨〜チェスト〜 #弐",
+    "slug": "tournament/-3236",
+    "startAt": 1792803600,
+    "endAt": 1792834200,
+    "numAttendees": 55,
+    "city": "鹿児島市",
+    "addrState": "鹿児島県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "知恵捨～チェスト～ #弐",
+        "numEntrants": 55,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 964564,
+    "name": "マエスマ'HIT#203_大阪 / Maesuma'HIT#203_Osaka",
+    "slug": "tournament/hit-203_-maesuma-hit-203_osaka",
+    "startAt": 1792663200,
+    "endAt": 1792677600,
+    "numAttendees": 39,
+    "city": "大阪市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 39,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 964985,
+    "name": "Shibuya G.G.Smash Weekly 85",
+    "slug": "tournament/shibuya-g-g-smash-weekly-85",
+    "startAt": 1792659600,
+    "endAt": 1792675800,
+    "numAttendees": 38,
+    "city": "渋谷区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles",
+        "numEntrants": 35,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 965048,
+    "name": "Weekly Smash Party ～スマパ～ #249",
+    "slug": "tournament/weekly-smash-party-249",
+    "startAt": 1792573200,
+    "endAt": 1792589400,
+    "numAttendees": 83,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SPECIAL 1on1/ Ultimate Singles",
+        "numEntrants": 64,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 964110,
+    "name": "マエスマ'HIT#202_京都 / Maesuma'HIT#202_Kyoto",
+    "slug": "tournament/hit-202_-maesuma-hit-202_kyoto",
+    "startAt": 1792404000,
+    "endAt": 1792418400,
+    "numAttendees": 46,
+    "city": "京都市",
+    "addrState": "京都府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 44,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 950954,
+    "name": "渋谷大乱 第二陣/SHIBUYA DAIRAN -Second Strike-",
+    "slug": "tournament/shibuya-dairan-second-strike",
+    "startAt": 1792287000,
+    "endAt": 1792315800,
+    "numAttendees": 294,
+    "city": "渋谷区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "渋谷大乱/SHIBUYA DAIRAN",
+        "numEntrants": 294,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 948886,
+    "name": "岡スマSPFinal / OkasumaSP#18",
+    "slug": "tournament/spfinal-okasumasp-18",
+    "startAt": 1792281600,
+    "endAt": 1792324800,
+    "numAttendees": 133,
+    "city": "倉敷市",
+    "addrState": "岡山県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 128,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 962820,
+    "name": "Weekly Smash Party ～スマパ～ #248[拡大版]",
+    "slug": "tournament/weekly-smash-party-248",
+    "startAt": 1792202400,
+    "endAt": 1792238400,
+    "numAttendees": 98,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SPECIAL 1on1/ Ultimate Singles",
+        "numEntrants": 98,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 951406,
+    "name": "岐阜スマ10thANNIVERSARY",
+    "slug": "tournament/10thanniversary",
+    "startAt": 1792198800,
+    "endAt": 1792234800,
+    "numAttendees": 95,
+    "city": "岐阜市",
+    "addrState": "岐阜県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "gifusma10thANNVERSARY",
+        "numEntrants": 95,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 955918,
+    "name": "【第63回】晴れスマ",
+    "slug": "tournament/63-23",
+    "startAt": 1792198800,
+    "endAt": 1792234800,
+    "numAttendees": 32,
+    "city": "岡山市",
+    "addrState": "岡山県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "第63回 晴れスマ",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 961173,
+    "name": "16(金)上野スマコミ#573(オープン)",
+    "slug": "tournament/16-573",
+    "startAt": 1792137600,
+    "endAt": 1792159200,
+    "numAttendees": 36,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 36,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 958479,
+    "name": "みどブラRevival#16",
+    "slug": "tournament/revival-16",
+    "startAt": 1791770400,
+    "endAt": 1791799200,
+    "numAttendees": 46,
+    "city": "福岡市",
+    "addrState": "福岡県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "1on1トーナメント",
+        "numEntrants": 44,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 942727,
+    "name": "カリスマチーム#3",
+    "slug": "tournament/3-155",
+    "startAt": 1791763200,
+    "endAt": 1791802800,
+    "numAttendees": 73,
+    "city": "大府市",
+    "addrState": "愛知県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "ダブルス/Doubles",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 954959,
+    "name": "IMPACT MAJOR#6",
+    "slug": "tournament/impact-major-6",
+    "startAt": 1791763200,
+    "endAt": 1791802800,
+    "numAttendees": 146,
+    "city": "町田市",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 142,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 955013,
+    "name": "スマバトNEXUS 1/SUMABATO NEXUS 1",
+    "slug": "tournament/nexus-1-sumabato-nexus-1",
+    "startAt": 1791730800,
+    "endAt": 1791802800,
+    "numAttendees": 66,
+    "city": "大阪市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "1on1(制限あり)",
+        "numEntrants": 62,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 957217,
+    "name": "11(日)上野スマコミ#569(オープン)",
+    "slug": "tournament/11-569",
+    "startAt": 1791687600,
+    "endAt": 1791712800,
+    "numAttendees": 37,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 37,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 952117,
+    "name": "Follow Me #3",
+    "slug": "tournament/follow-me-3-1",
+    "startAt": 1791680400,
+    "endAt": 1791720000,
+    "numAttendees": 41,
+    "city": "札幌市",
+    "addrState": "北海道",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Follow Me #3",
+        "numEntrants": 40,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 941328,
+    "name": "Higher!!! #3",
+    "slug": "tournament/higher-3-1",
+    "startAt": 1791676800,
+    "endAt": 1791712800,
+    "numAttendees": 32,
+    "city": "射水市",
+    "addrState": "富山県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 946670,
+    "name": "千スマ / Sen Smash SP #8",
+    "slug": "tournament/sen-smash-sp-8",
+    "startAt": 1791676800,
+    "endAt": 1791720000,
+    "numAttendees": 94,
+    "city": "柏市",
+    "addrState": "千葉県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス / Singles",
+        "numEntrants": 74,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 954636,
+    "name": "【第12回】Moon!",
+    "slug": "tournament/12-moon-1",
+    "startAt": 1791597600,
+    "endAt": 1791626400,
+    "numAttendees": 50,
+    "city": "広島市",
+    "addrState": "広島県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス/1on1 tournament",
+        "numEntrants": 45,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 935393,
+    "name": "仁義 -志-",
+    "slug": "tournament/-3163",
+    "startAt": 1791594000,
+    "endAt": 1791626400,
+    "numAttendees": 237,
+    "city": "浦安市",
+    "addrState": "千葉県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルストーナメント/Singles",
+        "numEntrants": 223,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 962891,
+    "name": "【11/1(日)開催！】船スマ32人規模トーナメント【船橋スマブラ対戦会】",
+    "slug": "tournament/11-1-32",
+    "startAt": 1791558060,
+    "endAt": 1793458740,
+    "numAttendees": 32,
+    "city": "船橋市",
+    "addrState": "千葉県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 957216,
+    "name": "9(金)上野スマコミ#567(オープン)",
+    "slug": "tournament/9-567",
+    "startAt": 1791532800,
+    "endAt": 1791554400,
+    "numAttendees": 34,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 34,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 961534,
+    "name": "Paradise Cup #132",
+    "slug": "tournament/paradise-cup-132",
+    "startAt": 1791457200,
+    "endAt": 1791466200,
+    "numAttendees": 63,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SF6 1vs1",
+        "numEntrants": 63,
+        "videogame": {
+          "id": 43868,
+          "name": "Street Fighter 6"
+        }
+      }
+    ]
+  },
+  {
+    "id": 960451,
+    "name": "Weekly Smash Party ～スマパ～ #247",
+    "slug": "tournament/weekly-smash-party-247",
+    "startAt": 1791363600,
+    "endAt": 1791379800,
+    "numAttendees": 77,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SPECIAL 1on1/ Ultimate Singles",
+        "numEntrants": 64,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 952964,
+    "name": "西条スマッシュ#17",
+    "slug": "tournament/17-21",
+    "startAt": 1791084600,
+    "endAt": 1791113400,
+    "numAttendees": 38,
+    "city": "東広島市",
+    "addrState": "広島県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス/Singles",
+        "numEntrants": 38,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 957213,
+    "name": "4(日)上野スマコミ#562(オープン)",
+    "slug": "tournament/4-562",
+    "startAt": 1791082800,
+    "endAt": 1791108000,
+    "numAttendees": 47,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 45,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 951390,
+    "name": "第32回　兵庫対戦会",
+    "slug": "tournament/32-19",
+    "startAt": 1790989200,
+    "endAt": 1791025200,
+    "numAttendees": 66,
+    "city": "西宮市",
+    "addrState": "兵庫県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "1on1 Main event",
+        "numEntrants": 66,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 904685,
+    "name": "BIG BANG FIST 2026",
+    "slug": "tournament/big-bang-fist-2026",
+    "startAt": 1790985600,
+    "endAt": 1791039540,
+    "numAttendees": 256,
+    "city": "港区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "TEKKEN 8 - Singles (TWT 2026 - Challenger Event)",
+        "numEntrants": 256,
+        "videogame": {
+          "id": 49783,
+          "name": "TEKKEN 8"
+        }
+      }
+    ]
+  },
+  {
+    "id": 957210,
+    "name": "2(金)上野スマコミ#561(オープン)",
+    "slug": "tournament/2-561",
+    "startAt": 1790928000,
+    "endAt": 1790949600,
+    "numAttendees": 39,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 39,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 959297,
+    "name": "Paradise Cup #131",
+    "slug": "tournament/paradise-cup-131",
+    "startAt": 1790852400,
+    "endAt": 1790861400,
+    "numAttendees": 70,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SF6 1vs1",
+        "numEntrants": 70,
+        "videogame": {
+          "id": 43868,
+          "name": "Street Fighter 6"
+        }
+      }
+    ]
+  },
+  {
+    "id": 956861,
+    "name": "Weekly Smash Party ～スマパ～ #246",
+    "slug": "tournament/weekly-smash-party-246",
+    "startAt": 1790758800,
+    "endAt": 1790775000,
+    "numAttendees": 66,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SPECIAL 1on1/ Ultimate Singles",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      },
+      {
+        "name": "カジュアルトーナメント / Casual Tournament",
+        "numEntrants": 17,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 949963,
+    "name": "NEXUS#2",
+    "slug": "tournament/nexus-2-1",
+    "startAt": 1790481600,
+    "endAt": 1790503200,
+    "numAttendees": 38,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Marvel Tokon: Fighting Souls Singles",
+        "numEntrants": 38,
+        "videogame": {
+          "id": 107706,
+          "name": "Marvel Tokon: Fighting Souls"
+        }
+      }
+    ]
+  },
+  {
+    "id": 949713,
+    "name": "第73回スマバトSP",
+    "slug": "tournament/73-sp-1",
+    "startAt": 1790474400,
+    "endAt": 1790505000,
+    "numAttendees": 303,
+    "city": "大東市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "予選あり1on1トーナメント",
+        "numEntrants": 281,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 952054,
+    "name": "Paradise Cup Holiday",
+    "slug": "tournament/paradise-cup-holiday",
+    "startAt": 1790398800,
+    "endAt": 1790416800,
+    "numAttendees": 93,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Marvel Tokon : 1vs1",
+        "numEntrants": 19,
+        "videogame": {
+          "id": 107706,
+          "name": "Marvel Tokon: Fighting Souls"
+        }
+      },
+      {
+        "name": "SF6 : 1vs1",
+        "numEntrants": 65,
+        "videogame": {
+          "id": 43868,
+          "name": "Street Fighter 6"
+        }
+      },
+      {
+        "name": "SFV : 1vs1",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 10055,
+          "name": "Street Fighter V"
+        }
+      }
+    ]
+  },
+  {
+    "id": 949348,
+    "name": "26(土)上野スマコミ#556(オープン)",
+    "slug": "tournament/26-556",
+    "startAt": 1790391600,
+    "endAt": 1790416800,
+    "numAttendees": 41,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 41,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 935343,
+    "name": "INNOSUMA!! GRAND Ⅲ",
+    "slug": "tournament/innosuma-grand-3",
+    "startAt": 1790388000,
+    "endAt": 1790420400,
+    "numAttendees": 56,
+    "city": "和泉市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "スマブラSP 1on1 トーナメント",
+        "numEntrants": 55,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 946547,
+    "name": "りぷぶらSP16",
+    "slug": "tournament/sp16-3",
+    "startAt": 1790388000,
+    "endAt": 1790424000,
+    "numAttendees": 51,
+    "city": "浜松市",
+    "addrState": "静岡県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "1on1",
+        "numEntrants": 47,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 946865,
+    "name": "Fist.of.Flavor #2",
+    "slug": "tournament/fist-of-flavor-2",
+    "startAt": 1790388000,
+    "endAt": 1790416800,
+    "numAttendees": 36,
+    "city": "札幌市",
+    "addrState": "北海道",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Fist.of.Flavor",
+        "numEntrants": 36,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 949297,
+    "name": "25(金)上野スマコミ#555(オープン)",
+    "slug": "tournament/25-555",
+    "startAt": 1790323200,
+    "endAt": 1790344800,
+    "numAttendees": 32,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 956090,
+    "name": "Paradise Cup #130",
+    "slug": "tournament/paradise-cup-130",
+    "startAt": 1790247600,
+    "endAt": 1790256600,
+    "numAttendees": 57,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SF6 1vs1",
+        "numEntrants": 57,
+        "videogame": {
+          "id": 43868,
+          "name": "Street Fighter 6"
+        }
+      }
+    ]
+  },
+  {
+    "id": 945476,
+    "name": "みどブラRevival#15",
+    "slug": "tournament/revival-15",
+    "startAt": 1790128800,
+    "endAt": 1790157600,
+    "numAttendees": 59,
+    "city": "福岡市",
+    "addrState": "福岡県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "1on1トーナメント",
+        "numEntrants": 59,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 892297,
+    "name": "銀工杯#3",
+    "slug": "tournament/3-133",
+    "startAt": 1790121600,
+    "endAt": 1790168400,
+    "numAttendees": 144,
+    "city": "川崎市",
+    "addrState": "神奈川県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles",
+        "numEntrants": 142,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 950915,
+    "name": "四闘-Quattro-#7",
+    "slug": "tournament/quattro-7",
+    "startAt": 1790049600,
+    "endAt": 1790082000,
+    "numAttendees": 32,
+    "city": "四日市市",
+    "addrState": "三重県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "四闘-Quattro-",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 931505,
+    "name": "SplashGo! #14",
+    "slug": "tournament/splashgo-14",
+    "startAt": 1789905600,
+    "endAt": 1789988400,
+    "numAttendees": 481,
+    "city": "港区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Turf War",
+        "numEntrants": 119,
+        "videogame": {
+          "id": 36202,
+          "name": "Splatoon 3"
+        }
+      }
+    ]
+  },
+  {
+    "id": 923464,
+    "name": "ウメブラSP13 / UmeburaSP13",
+    "slug": "tournament/sp13-umeburasp13",
+    "startAt": 1789866000,
+    "endAt": 1789984800,
+    "numAttendees": 952,
+    "city": "港区",
+    "addrState": "東京都",
+    "venueName": "Pio, Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルストーナメント / Singles",
+        "numEntrants": 952,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 949295,
+    "name": "19(土夜)上野スマコミ#552.5(オープン)",
+    "slug": "tournament/19-552-5",
+    "startAt": 1789804800,
+    "endAt": 1789826400,
+    "numAttendees": 49,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 950141,
+    "name": "深スマ対戦会#17",
+    "slug": "tournament/17-20",
+    "startAt": 1789790400,
+    "endAt": 1789810200,
+    "numAttendees": 51,
+    "city": "京都市",
+    "addrState": "京都府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Ultmate Singles",
+        "numEntrants": 51,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 949293,
+    "name": "19(土昼)上野スマコミ#552(オープン)",
+    "slug": "tournament/19-552",
+    "startAt": 1789786800,
+    "endAt": 1789812000,
+    "numAttendees": 66,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 66,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 943422,
+    "name": "FlyHigh!!#29 96人トーナメント 埼玉県熊谷市スマブラ大会",
+    "slug": "tournament/flyhigh-29-96",
+    "startAt": 1789783200,
+    "endAt": 1789812000,
+    "numAttendees": 91,
+    "city": "熊谷市",
+    "addrState": "埼玉県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Fly High!! 96人トーナメント 埼玉県熊谷市スマブラ大会",
+        "numEntrants": 91,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 944221,
+    "name": "18(金)上野スマコミ#551(オープン)",
+    "slug": "tournament/18-551",
+    "startAt": 1789718400,
+    "endAt": 1789740000,
+    "numAttendees": 63,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 62,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 952089,
+    "name": "Shibuya G.G.Smash Weekly 80",
+    "slug": "tournament/shibuya-g-g-smash-weekly-80",
+    "startAt": 1789635600,
+    "endAt": 1789651800,
+    "numAttendees": 38,
+    "city": "渋谷区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles",
+        "numEntrants": 37,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 943864,
+    "name": "17(木)上野スマコミ#550(オープン)",
+    "slug": "tournament/17-550-1",
+    "startAt": 1789632000,
+    "endAt": 1789653600,
+    "numAttendees": 39,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 39,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 951767,
+    "name": "Weekly Smash Party ～スマパ～ #245",
+    "slug": "tournament/weekly-smash-party-245",
+    "startAt": 1789549200,
+    "endAt": 1789565400,
+    "numAttendees": 79,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SPECIAL 1on1/ Ultimate Singles",
+        "numEntrants": 69,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 951397,
+    "name": "渋谷”達” #141 shibuya -tatsu-",
+    "slug": "tournament/141-shibuya-tatsu-1",
+    "startAt": 1789466400,
+    "endAt": 1789479000,
+    "numAttendees": 32,
+    "city": "渋谷区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 952719,
+    "name": "TDSC 2 OVERDRIVE #1",
+    "slug": "tournament/tdsc-2-overdrive-1",
+    "startAt": 1789441200,
+    "endAt": 1789480800,
+    "numAttendees": 32,
+    "city": null,
+    "addrState": "神奈川県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "【Vertical】シングルストーナメント / Singles",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 35678,
+          "name": "Other"
+        }
+      }
+    ]
+  },
+  {
+    "id": 917269,
+    "name": "to get off 3",
+    "slug": "tournament/to-get-off-3",
+    "startAt": 1789270200,
+    "endAt": 1789290000,
+    "numAttendees": 47,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Ultimate Singles",
+        "numEntrants": 47,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 946066,
+    "name": "TO WIN#13",
+    "slug": "tournament/to-win-13",
+    "startAt": 1789261200,
+    "endAt": 1789297200,
+    "numAttendees": 60,
+    "city": "渋谷区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles",
+        "numEntrants": 60,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 943829,
+    "name": "【第61回】晴れスマ",
+    "slug": "tournament/61-1",
+    "startAt": 1789257600,
+    "endAt": 1789297200,
+    "numAttendees": 47,
+    "city": "岡山市",
+    "addrState": "岡山県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "第61回 晴れスマ",
+        "numEntrants": 47,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 944843,
+    "name": "EPOCHI Making #1",
+    "slug": "tournament/epochi-making-1",
+    "startAt": 1789254060,
+    "endAt": 1789308000,
+    "numAttendees": 42,
+    "city": "札幌市",
+    "addrState": "北海道",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Ultimate Singles",
+        "numEntrants": 42,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 943233,
+    "name": "技科スマ#9/gikasuma9",
+    "slug": "tournament/9-gikasuma9",
+    "startAt": 1789225260,
+    "endAt": 1789248600,
+    "numAttendees": 35,
+    "city": "Nagaoka",
+    "addrState": "Niigata",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "スマブラSP 1 on 1",
+        "numEntrants": 35,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 915331,
+    "name": "ゴクスマSP5",
+    "slug": "tournament/sp5-2",
+    "startAt": 1789178400,
+    "endAt": 1789214400,
+    "numAttendees": 111,
+    "city": "知立市",
+    "addrState": "愛知県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "GOKUSUMA SP5",
+        "numEntrants": 111,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 944196,
+    "name": "【第11回】Moon!",
+    "slug": "tournament/11-moon",
+    "startAt": 1789178400,
+    "endAt": 1789207200,
+    "numAttendees": 50,
+    "city": "広島市",
+    "addrState": "広島県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス/1on1 tournament",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 944246,
+    "name": "TERAHORNS対戦会#11",
+    "slug": "tournament/terahorns-11",
+    "startAt": 1789138800,
+    "endAt": 1789225140,
+    "numAttendees": 48,
+    "city": "千代田区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "TERAHORNS対戦会#11",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 943853,
+    "name": "11(金)上野スマコミ#545(オープン)",
+    "slug": "tournament/11-545",
+    "startAt": 1789113600,
+    "endAt": 1789135200,
+    "numAttendees": 48,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 47,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 912496,
+    "name": "スマサー合宿/SC Goat Shook #9",
+    "slug": "tournament/sc-goat-shook-9",
+    "startAt": 1789084800,
+    "endAt": 1789225200,
+    "numAttendees": 191,
+    "city": "白子町",
+    "addrState": "千葉県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Ultimate Singles",
+        "numEntrants": 190,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      },
+      {
+        "name": "3on3 Crews",
+        "numEntrants": 59,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 951672,
+    "name": "Paradise Cup #129",
+    "slug": "tournament/paradise-cup-129-1",
+    "startAt": 1789038000,
+    "endAt": 1789047000,
+    "numAttendees": 60,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SF6 1vs1",
+        "numEntrants": 60,
+        "videogame": {
+          "id": 43868,
+          "name": "Street Fighter 6"
+        }
+      }
+    ]
+  },
+  {
+    "id": 949429,
+    "name": "Weekly Smash Party ～スマパ～ #244",
+    "slug": "tournament/weekly-smash-party-244",
+    "startAt": 1788944400,
+    "endAt": 1788960600,
+    "numAttendees": 56,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SPECIAL 1on1/ Ultimate Singles",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      },
+      {
+        "name": "カジュアルトーナメント / Casual Tournament",
+        "numEntrants": 7,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 945726,
+    "name": "西条スマッシュ#16",
+    "slug": "tournament/16-35",
+    "startAt": 1788665400,
+    "endAt": 1788694200,
+    "numAttendees": 42,
+    "city": "東広島市",
+    "addrState": "広島県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス/Singles",
+        "numEntrants": 38,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 942413,
+    "name": "A-LegⅩ -Arrival new Xenith-",
+    "slug": "tournament/a-leg-arrival-new-xenith",
+    "startAt": 1788656400,
+    "endAt": 1788685200,
+    "numAttendees": 32,
+    "city": "新潟市",
+    "addrState": "新潟県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles tournament",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 935582,
+    "name": "IMPACT MAJOR#5",
+    "slug": "tournament/impact-major-5",
+    "startAt": 1788652800,
+    "endAt": 1788692400,
+    "numAttendees": 190,
+    "city": "町田市",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 183,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 934675,
+    "name": "第53回クロブラ/神奈川スマブラ対戦会クロブラ/Kurobra53",
+    "slug": "tournament/53-kurobra53",
+    "startAt": 1788570000,
+    "endAt": 1788602400,
+    "numAttendees": 211,
+    "city": "横浜市",
+    "addrState": "神奈川県",
+    "venueName": "おださがプラザ",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Kurobra/SP 1on1トーナメント",
+        "numEntrants": 185,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      },
+      {
+        "name": "Kurobra/Melee Singles",
+        "numEntrants": 12,
+        "videogame": {
+          "id": 1,
+          "name": "Super Smash Bros. Melee"
+        }
+      }
+    ]
+  },
+  {
+    "id": 933133,
+    "name": "新ニョッスマ＃２",
+    "slug": "tournament/-3145",
+    "startAt": 1788534000,
+    "endAt": 1788609600,
+    "numAttendees": 42,
+    "city": "名古屋市",
+    "addrState": "愛知県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "スマッシュブラザーズSP 1on1 トーナメント",
+        "numEntrants": 42,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 943842,
+    "name": "4(金)上野スマコミ#541(オープン)",
+    "slug": "tournament/4-541",
+    "startAt": 1788508800,
+    "endAt": 1788530400,
+    "numAttendees": 43,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 42,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 948906,
+    "name": "Tomica Double Survival Championship",
+    "slug": "tournament/tomica-double-survival-championship",
+    "startAt": 1788498000,
+    "endAt": 1788789600,
+    "numAttendees": 66,
+    "city": null,
+    "addrState": null,
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス トーナメント / Singles",
+        "numEntrants": 66,
+        "videogame": {
+          "id": 48707,
+          "name": "Other"
+        }
+      }
+    ]
+  },
+  {
+    "id": 947493,
+    "name": "Paradise Cup #128",
+    "slug": "tournament/paradise-cup-128",
+    "startAt": 1788433200,
+    "endAt": 1788442200,
+    "numAttendees": 84,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SF6 1vs1",
+        "numEntrants": 84,
+        "videogame": {
+          "id": 43868,
+          "name": "Street Fighter 6"
+        }
+      }
+    ]
+  },
+  {
+    "id": 947515,
+    "name": "Weekly Smash Party ～スマパ～ #243",
+    "slug": "tournament/weekly-smash-party-243",
+    "startAt": 1788339600,
+    "endAt": 1788355800,
+    "numAttendees": 73,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SPECIAL 1on1/ Ultimate Singles",
+        "numEntrants": 64,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 937956,
+    "name": "30(日)上野スマコミ#537(オープン)",
+    "slug": "tournament/30-537",
+    "startAt": 1788058800,
+    "endAt": 1788084000,
+    "numAttendees": 35,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 35,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 935968,
+    "name": "マエスマ'GRAND WARS#3 / Maesuma'GRAND WARS#3",
+    "slug": "tournament/grand-wars-3-maesuma-grand-wars-3",
+    "startAt": 1788053400,
+    "endAt": 1788087600,
+    "numAttendees": 409,
+    "city": "東大阪市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 374,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 925934,
+    "name": "Vic-Seekers #1",
+    "slug": "tournament/vic-seekers-1",
+    "startAt": 1787970600,
+    "endAt": 1788001200,
+    "numAttendees": 208,
+    "city": "荒川区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Ultimate Singles",
+        "numEntrants": 199,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 938005,
+    "name": "極冠ダブルス#9/Kyokkan Doubles#9",
+    "slug": "tournament/9-kyokkan-doubles-9",
+    "startAt": 1787968800,
+    "endAt": 1787985000,
+    "numAttendees": 34,
+    "city": "札幌市",
+    "addrState": "北海道",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "KYOKKAN Doubles",
+        "numEntrants": 16,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 937614,
+    "name": "第72回スマバトSP",
+    "slug": "tournament/72-sp-1",
+    "startAt": 1787967600,
+    "endAt": 1787999400,
+    "numAttendees": 360,
+    "city": "大東市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "予選あり1on1トーナメント",
+        "numEntrants": 318,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 941282,
+    "name": "深スマ対戦会#16",
+    "slug": "tournament/16-34",
+    "startAt": 1787880600,
+    "endAt": 1787907600,
+    "numAttendees": 48,
+    "city": "京都市",
+    "addrState": "京都府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Ultmate Singles",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 946839,
+    "name": "Paradise Cup #127",
+    "slug": "tournament/paradise-cup-127",
+    "startAt": 1787828400,
+    "endAt": 1787837400,
+    "numAttendees": 91,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SF6 1vs1",
+        "numEntrants": 91,
+        "videogame": {
+          "id": 43868,
+          "name": "Street Fighter 6"
+        }
+      }
+    ]
+  },
+  {
+    "id": 939013,
+    "name": "マエスマ'HIT#193 / Maesuma'HIT#193",
+    "slug": "tournament/hit-193-maesuma-hit-193",
+    "startAt": 1787824800,
+    "endAt": 1787839200,
+    "numAttendees": 48,
+    "city": "大阪市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 47,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 945154,
+    "name": "26(水)上野スマコミ#533(オープン)",
+    "slug": "tournament/26-533",
+    "startAt": 1787731200,
+    "endAt": 1787752800,
+    "numAttendees": 32,
+    "city": "台東区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "シングルス（１on１トーナメント）",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 935332,
+    "name": "INNOSUMA!! RAISE#3",
+    "slug": "tournament/innosuma-raise-3",
+    "startAt": 1787457600,
+    "endAt": 1787479200,
+    "numAttendees": 35,
+    "city": "和泉市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "スマブラSP 1on1 トーナメント",
+        "numEntrants": 35,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 936065,
+    "name": "九龍-KOWLOON-#18.5",
+    "slug": "tournament/kowloon-18-5",
+    "startAt": 1787446800,
+    "endAt": 1787490000,
+    "numAttendees": 111,
+    "city": "福岡市",
+    "addrState": "福岡県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "KOWLOON_SP",
+        "numEntrants": 107,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 940813,
+    "name": "第22回夢スマ",
+    "slug": "tournament/22-21",
+    "startAt": 1787410800,
+    "endAt": 1787479200,
+    "numAttendees": 34,
+    "city": "豊橋市",
+    "addrState": "愛知県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "第22回夢スマ",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 923864,
+    "name": "渋谷大乱 第一陣/SHIBUYA DAIRAN -First Strike-",
+    "slug": "tournament/shibuya-dairan-first-strike",
+    "startAt": 1787360400,
+    "endAt": 1787392800,
+    "numAttendees": 298,
+    "city": "渋谷区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "渋谷大乱/SHIBUYA DAIRAN",
+        "numEntrants": 256,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 928638,
+    "name": "BIG LAGOON with 銭スマ",
+    "slug": "tournament/big-lagoon-with",
+    "startAt": 1787360400,
+    "endAt": 1787392800,
+    "numAttendees": 151,
+    "city": "観音寺市",
+    "addrState": "香川県",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "BIG LAGOON with 銭スマ",
+        "numEntrants": 151,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 938965,
+    "name": "マエスマ'HIT#191 / Maesuma'HIT#191",
+    "slug": "tournament/hit-191-maesuma-hit-191",
+    "startAt": 1787220000,
+    "endAt": 1787234400,
+    "numAttendees": 48,
+    "city": "大阪市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 48,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 942747,
+    "name": "Shibuya G.G.Smash Weekly 76",
+    "slug": "tournament/shibuya-g-g-smash-weekly-76",
+    "startAt": 1787216400,
+    "endAt": 1787232600,
+    "numAttendees": 32,
+    "city": "渋谷区",
+    "addrState": "東京都",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 942693,
+    "name": "Weekly Smash Party ～スマパ～ #242",
+    "slug": "tournament/weekly-smash-party-242",
+    "startAt": 1787130000,
+    "endAt": 1787146200,
+    "numAttendees": 69,
+    "city": "中野区",
+    "addrState": "東京都",
+    "venueName": "Red Bull Gaming Sphere Tokyo",
+    "isOnline": false,
+    "events": [
+      {
+        "name": "SPECIAL 1on1/ Ultimate Singles",
+        "numEntrants": 64,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  },
+  {
+    "id": 938907,
+    "name": "マエスマ'HIT#190 / Maesuma'HIT#190",
+    "slug": "tournament/hit-190-maesuma-hit-190",
+    "startAt": 1786960800,
+    "endAt": 1786975200,
+    "numAttendees": 35,
+    "city": "大阪市",
+    "addrState": "大阪府",
+    "venueName": null,
+    "isOnline": false,
+    "events": [
+      {
+        "name": "Singles Tournament",
+        "numEntrants": 32,
+        "videogame": {
+          "id": 1386,
+          "name": "Super Smash Bros. Ultimate"
+        }
+      }
+    ]
+  }
+]

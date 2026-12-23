@@ -6,7 +6,7 @@
 
 | 大会名 | 対象タイトル | 開催時期（2025年） | 主催者・運営母体 | 区分 | 形式 |
 | --- | --- | --- | --- | --- | --- |
-| [RTA in Japan シリーズ（Summer / Winter 2025）](rta-in-japan.md) | 多タイトル（RTA全般） | 2025年夏 / 2025年12月 | 一般社団法人RTA in Japan | `コミュニティ・有志` | RTAイベント |
 | [身内メンツでDQRTAリレー 第17回](miuchi-dqrta-relay-17.md) | ドラゴンクエストシリーズ（8作リレー） | 2025年11月頃 | DQRTAコミュニティ有志 | `コミュニティ・有志` | RTAイベント |
+| [RTA in Japan シリーズ（Summer / Winter 2025）](rta-in-japan.md) | 多タイトル（RTA全般） | 2025年夏 / 2025年12月 | 一般社団法人RTA in Japan | `コミュニティ・有志` | RTAイベント |
 
 [← 2025年カタログに戻る](../../index.md) / [全体カタログ（wiki/index.md）](../../../../index.md)
