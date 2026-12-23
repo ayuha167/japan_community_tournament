@@ -51,3 +51,8 @@
 
 - TAIYORO（GRAPHT CUP 2026, 駒場杯2026, デザームカップ, 豊スタカップ, かぼカップ）、イカナカマ3（AREA CUP Live!, もちっぷる杯, ちゃんうめ杯, リトっぷる杯）、ぷよぷよキャンプ（静岡ワールド対戦会, 九頭龍杯, IPS対戦会, 新宿スポラン対戦会, 飛車ぷよ！, ナイスミドル限定大会）、ポケモンオフ（めーオフ, JECオフ, さんポケオフ会）の計 **18件** を2026年Wikiへ追加。
 - **最新合計**: 2025年=114件 / 2026年=322件 / 2027年=35件。
+
+## 2026-12-24 — 大会開催ガイドラインまとめ（`wiki/guidelines.md`）の作成
+
+- 2026年に発表・大幅改定された主要ガイドライン（ポケモン『Pokémon Champions』、カプコン『スト6』等、Riot Games『VALORANT』、Ubisoft『R6S』）を整理。
+- 過去の主要ガイドライン（任天堂、JeSU、SNK、Cygames/Shadowverse、Blizzard/Overwatch、Psyonix/Rocket League、Valve/Counter-Strike）もあわせて `wiki/guidelines.md` に統合し、`README.md` および `wiki/index.md` からリンク。
