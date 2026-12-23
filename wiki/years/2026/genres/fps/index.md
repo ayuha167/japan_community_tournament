@@ -2,7 +2,7 @@
 
 主な対象タイトル: VALORANT, Overwatch 2, Apex Legends
 
-収録件数: **17件**
+収録件数: **19件**
 
 | 大会名 | 対象タイトル | 開催時期（2026年） | 主催者・運営母体 | 区分 | 形式 |
 | --- | --- | --- | --- | --- | --- |
@@ -10,8 +10,10 @@
 | [Crazy Raccoon Cup Apex Legends](cr-cup-apex.md) | Apex Legends | 2026年開催 | Crazy Raccoon | `企業・プロチーム関連` | オンライン大会 |
 | [Crazy Raccoon Cup Overwatch](cr-cup-overwatch.md) | Overwatch 2 | 2026年開催 | Crazy Raccoon | `企業・プロチーム関連` | オンライン大会 |
 | [Clutch the Battle（CtB）Daily Match](ctb-daily-match.md) | VALORANT | 平日毎日20時 | CtB運営 | `企業・プロチーム関連` | オンライン定例・カスタム |
+| [第5回 デザームカップ](dezarm-cup-5.md) | Apex Legends | 2026年開催 | コミュニティ・個人主催 | `個人主催` | オンライン大会 |
 | [Generic Community Cup Vol.5 等](generic-community-cup.md) | Overwatch 2 | 定期開催 | Generic Community運営 | `コミュニティ・有志` | オンライン大会 |
 | [Apex Legends INZONE Community Cup](inzone-community-cup-apex.md) | Apex Legends | 2026年開催 | ソニーマーケティング / RATEL | `企業・プロチーム関連` | オンライン大会 |
+| [かぼカップ](kabo-cup.md) | FPS等（詳細要確認） | 2026年開催 | 個人・ストリーマー主催 | `個人主催` | オンライン大会 |
 | [LIMIT BREAK杯](limit-break-apex.md) | Apex Legends | 2026年10月開幕（Season 2） | 株式会社ミラティブ / 株式会社FT UNLIMIT | `企業・プロチーム関連` | オンライン大会 |
 | [Ludovate Cup](ludovate-cup.md) | VALORANT | 定期開催（複数日形式） | Ludovate運営 | `コミュニティ・有志` | オンライン大会 |
 | [LVH まおまる CUP](lvh-maomaru-cup.md) | VALORANT | 定期・不定期開催 | まおまる氏 / 北海道有志 | `個人主催` | 中規模オフライン大会 |

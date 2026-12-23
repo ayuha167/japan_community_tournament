@@ -2,7 +2,7 @@
 
 主な対象タイトル: スト6, GGST, UNI2, スト2, 鉄拳8, GBVSR, KOF, 2XKO, 餓狼CotW, MGCMCE 等
 
-収録件数: **65件**
+収録件数: **66件**
 
 | 大会名 | 対象タイトル | 開催時期（2026年） | 主催者・運営母体 | 区分 | 形式 |
 | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@
 | [Fighters Crossover 長野](fighters-crossover-nagano.md) | ストリートファイター6 | 2026年定期開催 | Fighters Crossover 長野 主催者 | `コミュニティ・有志` | 定例オフライン対戦会 |
 | [Fighters Crossover 全国大会 #03](fighters-crossover-national-03.md) | ストリートファイター6 | 2026年11月〜予選（決勝2027年3月） | Fighters Crossover運営 | `コミュニティ・有志` | 大型オフライン大会 |
 | [Fighters Crossover 徳島](fighters-crossover-tokushima.md) | ストリートファイター6 | 2026年定期開催 | Fighters Crossover 徳島 主催者 | `コミュニティ・有志` | 定例オフライン対戦会 |
+| [GRAPHT CUP 2026](grapht-cup-2026.md) | ストリートファイター6 | 2026年開催 | GRAPHT / MSY | `企業・プロチーム関連` | 中規模オフライン大会 |
 | [群馬格ゲークラブ オフ対戦会](gunma-kakuge-club.md) | ストリートファイター6中心 | 定期開催 | 群馬格ゲークラブ | `コミュニティ・有志` | 定例オフライン対戦会 |
 | [ハイタニ登竜門オープン 第4回](haitani-toryumon-open.md) | ストリートファイター6 | 2026年12月5日 | ハイタニ氏 / 関連運営 | `個人主催` | オンライン大会 |
 | [華金格ゲーnight](hanakin-kakuge-night.md) | スト6・GBVSRなど | 毎週金曜夜（定例） | KEIO eSTATION関連 / 要確認 | `店舗・地域団体` | 定例オフライン対戦会 |
