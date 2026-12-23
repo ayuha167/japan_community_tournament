@@ -2,7 +2,7 @@
 
 主な対象タイトル: スト6, GGST, UNI2, スト2, 鉄拳8, GBVSR, KOF, 2XKO, 餓狼CotW, MGCMCE 等
 
-収録件数: **33件**
+収録件数: **43件**
 
 | 大会名 | 対象タイトル | 開催時期（2026年） | 主催者・運営母体 | 区分 | 形式 |
 | --- | --- | --- | --- | --- | --- |
@@ -39,5 +39,16 @@
 | [BG Cup TWT DOJO](bg-cup-twt-dojo.md) | 鉄拳8 | 2026年開催 | 群馬地域コミュニティ有志 | `コミュニティ・有志` | 中規模オフライン大会 |
 | [BREAKING FIST](breaking-fist.md) | 鉄拳8 | 2026年定期開催 | 鉄拳8コミュニティ有志 | `コミュニティ・有志` | オンライン大会 |
 | [LAGLESSカップ](lagless-cup.md) | グランブルーファンタジーヴァーサス -ライジング-（GBVSR） | 2026年継続開催 | GBVSRコミュニティ有志 | `コミュニティ・有志` | オンライン大会 |
+
+| [OURSSHIP CUP](oursship-cup.md) | ストリートファイター6 | 2026年開催 | コミュニティ有志（Tonamel主催） | `コミュニティ・有志` | オンライン大会 |
+| [酒場杯](sakaba-hai.md) | ストリートファイター6 | 2026年開催 | 個人・有志主催（Tonamel） | `個人主催` | オンライン大会 |
+| [スライムCUP](slime-cup.md) | ストリートファイター6 | 2026年開催 | 個人・有志主催（Tonamel） | `個人主催` | オンライン大会 |
+| [火の鉄拳交流杯](hi-no-tekken.md) | 鉄拳8 | 2026年開催 | 鉄拳8コミュニティ有志（Tonamel） | `コミュニティ・有志` | オンライン大会 |
+| [TEKKEN8 THROW the SPARK ONLINE OPEN](throw-the-spark-tekken8.md) | 鉄拳8 | 2026年開催 | コミュニティ有志（Tonamel） | `コミュニティ・有志` | オンライン大会 |
+| [SHO拳カップ](shoken-cup.md) | 鉄拳8 | 2026年開催 | 個人・有志主催（Tonamel） | `個人主催` | オンライン大会 |
+| [MASTERCUP TRY TOKYO 2026](mastercup-try-tokyo-2026.md) | 鉄拳8 | 2026年開催 | MASTERCUP運営委員会 | `コミュニティ・有志` | 大型オフライン大会 |
+| [RISING FIELD](rising-field-gbvsr.md) | グランブルーファンタジーヴァーサス -ライジング-（GBVSR） | 2026年定期開催 | GBVSRコミュニティ有志（Tonamel） | `コミュニティ・有志` | オンライン大会 |
+| [大将杯](taisho-hai-gbvsr.md) | グランブルーファンタジーヴァーサス -ライジング-（GBVSR） | 2026年定期開催 | 個人・有志主催（Tonamel） | `個人主催` | オンライン大会 |
+| [ナルガ杯](naruga-hai-gbvsr.md) | グランブルーファンタジーヴァーサス -ライジング-（GBVSR） | 2026年定期開催 | ナルガ氏（個人主催 / Tonamel） | `個人主催` | オンライン大会 |
 
 [← 2026年カタログに戻る](../../index.md) / [全体カタログ（wiki/index.md）](../../../../index.md)
